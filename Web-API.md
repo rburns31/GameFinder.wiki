@@ -95,3 +95,11 @@ Example Headers
   "UID": "tripp@tripp-roberts.com"
 }
 ```
+Error
+```json
+{
+  "errors": [
+    "Authorized users only."
+  ]
+}
+```
