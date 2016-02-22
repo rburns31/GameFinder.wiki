@@ -18,10 +18,10 @@ Example Response
 ``` json
 {
   "data": {
-    "id": 2,
+    "id": 1,
     "provider": "email",
-    "uid": "tripp1@tripp-roberts.com",
-    "email": "tripp1@tripp-roberts.com"
+    "uid": "tripp@tripp-roberts.com",
+    "email": "tripp@tripp-roberts.com"
   }
 }
 ```
