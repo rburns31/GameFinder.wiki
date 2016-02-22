@@ -2,16 +2,6 @@
 https://fathomless-woodland-78351.herokuapp.com/api
 
 ## Users
-### Authentication  
-Example Headers
-```
-{
-  "Access-Token": "XM1cZm2pMDfrAZjsiktK0g",
-  "Client": "5nuZdjxKGPhQTaTvRx0Qrg",
-  "Token-Type": "Bearer",
-  "UID": "tripp@tripp-roberts.com"
-}
-```
 ### Sign In  
 ```
 POST /users/sign_in
@@ -93,3 +83,13 @@ Error Response
     ]
   }
 }
+### Authentication  
+Example Headers
+```
+{
+  "Access-Token": "XM1cZm2pMDfrAZjsiktK0g",
+  "Client": "5nuZdjxKGPhQTaTvRx0Qrg",
+  "Token-Type": "Bearer",
+  "UID": "tripp@tripp-roberts.com"
+}
+```
