@@ -2,7 +2,8 @@
 https://fathomless-woodland-78351.herokuapp.com/api
 
 ## Users
-###Example Authentication Headers  
+### Authentication  
+Example Headers
 ```
 {
   "Access-Token": "XM1cZm2pMDfrAZjsiktK0g",
