@@ -83,6 +83,7 @@ Error Response
     ]
   }
 }
+```
 ### Authentication  
 Example Headers
 ```
