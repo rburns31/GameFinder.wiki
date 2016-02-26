@@ -35,7 +35,7 @@ Error Response
 ```
 ### Sign Up
 ```
-POST /users/sign_up
+POST /users
 ```
 Example Request Body  
 ``` json
