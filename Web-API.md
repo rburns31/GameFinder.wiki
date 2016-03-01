@@ -86,6 +86,7 @@ Error Response
 }
 ```
 ### Preferences
+Preferences are polymorphic and can reference either competitors or leagues. Any preference with amount 0 will not be created, as 0 is the default preference.
 ```
 PUT /user/preferences
 ```
