@@ -146,7 +146,7 @@ Expected Response: All user preferences
     "preference_id": 22860,
     "amount": 1,
     "scale": 2
-  }
+  },
   {
     "preference_type": "League",
     "preference_id": 1,
