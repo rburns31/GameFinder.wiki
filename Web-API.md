@@ -85,6 +85,17 @@ Error Response
   }
 }
 ```
+### Preferences
+```
+PUT /user/preferences
+```
+Example Request
+```
+
+```
+Expected Response: All user preferences
+
+
 ### Authentication  
 Example Headers
 ```
