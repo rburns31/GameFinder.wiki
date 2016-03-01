@@ -129,12 +129,14 @@ Example Response
 ``` json
 [
   {
-    "id": 1,
-    "name": "MLB"
+    "id": 22858,
+    "league_id": 1,
+    "name": "Toronto Blue Jays"
   },
   {
-    "id": 2,
-    "name": "PGA"
+    "id": 22859,
+    "league_id": 1,
+    "name": "Tampa Bay Rays"
   }
 ]
 ```
