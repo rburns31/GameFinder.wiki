@@ -130,11 +130,11 @@ Example Response
 [
   {
     "id": 1,
-    "name": MLB
+    "name": "MLB"
   },
   {
     "id": 2,
-    "name": PGA
+    "name": "PGA"
   }
 ]
 ```
