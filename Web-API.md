@@ -110,6 +110,7 @@ Example Requests
   }
 }
 ```
+or
 ```json
 {
   "user": {    
