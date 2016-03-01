@@ -131,7 +131,34 @@ Example Requests
 }
 ```
 Expected Response: All user preferences
-
+```json
+[
+  {
+    "preference_type": "Competitor",
+    "preference_id": 22859,
+    "amount": 1,
+    "scale": 2
+  }, 
+  {
+    "preference_type": "Competitor",
+    "preference_id": 22860,
+    "amount": 1,
+    "scale": 2
+  }
+  {
+    "preference_type": "League",
+    "preference_id": 1,
+    "amount": 4,
+    "scale": 5
+  },
+  {
+    "preference_type": "League",
+    "preference_id": 2,
+    "amount": 2,
+    "scale": 5
+  }
+]
+```
 
 ### Authentication  
 Example Headers
