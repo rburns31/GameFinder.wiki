@@ -103,3 +103,40 @@ Error
   ]
 }
 ```
+## Leagues
+### Index
+```
+GET /leagues
+```
+Example Response
+``` json
+{
+  "status": "success",
+  "data": {
+    "id": 1,
+    "provider": "email",
+    "uid": "tripp@tripp-roberts.com",
+    "email": "tripp@tripp-roberts.com",
+    "created_at": "2016-02-22T20:55:30.777Z",
+    "updated_at": "2016-02-22T20:55:30.777Z"
+  }
+}
+```
+### Competitors
+```
+GET /leagues/:id/competitors
+```
+Example Response
+``` json
+{
+  "status": "success",
+  "data": {
+    "id": 1,
+    "provider": "email",
+    "uid": "tripp@tripp-roberts.com",
+    "email": "tripp@tripp-roberts.com",
+    "created_at": "2016-02-22T20:55:30.777Z",
+    "updated_at": "2016-02-22T20:55:30.777Z"
+  }
+}
+```
