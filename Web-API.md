@@ -89,9 +89,46 @@ Error Response
 ```
 PUT /user/preferences
 ```
-Example Request
+Example Requests
+```json
+{
+  "user": {    
+    "preferences_attributes": [ 
+      {
+        "preference_type": "Competitor",
+        "preference_id": 22859,
+        "amount": 1,
+        "scale": 2
+      },
+      {
+        "preference_type": "Competitor",
+        "preference_id": 22860,
+        "amount": 1,
+        "scale": 2
+      }
+    ]
+  }
+}
 ```
-
+```json
+{
+  "user": {    
+    "preferences_attributes": [ 
+      {
+        "preference_type": "League",
+        "preference_id": 1,
+        "amount": 4,
+        "scale": 5
+      },
+      {
+        "preference_type": "League",
+        "preference_id": 2,
+        "amount": 2,
+        "scale": 5
+      }
+    ]
+  }
+}
 ```
 Expected Response: All user preferences
 
