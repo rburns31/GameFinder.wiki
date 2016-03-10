@@ -1,4 +1,3 @@
-## Users
 ### Sign In  
 ```
 POST /users/sign_in
