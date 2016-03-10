@@ -14,7 +14,7 @@ Example Request Body
   "password": "password123"
 }
 ```
-Example Response  
+Example Response Body
 ``` json
 {
   "data": {
@@ -25,7 +25,7 @@ Example Response
   }
 }
 ```
-Error Response  
+Error Response Body
 ``` json
 {
   "errors": [
@@ -45,7 +45,7 @@ Example Request Body
   "password_confirmation": "password123"
 }
 ```
-Example Response
+Example Response Body
 ``` json
 {
   "status": "success",
@@ -59,7 +59,7 @@ Example Response
   }
 }
 ```
-Error Response
+Error Response Body
 ``` json
 {
   "status": "error",
@@ -132,7 +132,7 @@ or
   }
 }
 ```
-Expected Response: All user preferences
+Expected Response Body: All user preferences
 ```json
 [
   {
@@ -174,7 +174,7 @@ Example Request Body
   }
 }
 ```
-Expected Response: All user televisions
+Expected Response Body: All user televisions
 ``` json
 [
   {
@@ -210,7 +210,7 @@ Error
 ```
 GET /leagues
 ```
-Example Response
+Example Response Body
 ``` json
 [
   {
@@ -227,7 +227,7 @@ Example Response
 ```
 GET /leagues/:id/competitors
 ```
-Example Response
+Example Response Body
 ``` json
 [
   {
