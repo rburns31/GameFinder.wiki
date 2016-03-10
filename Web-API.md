@@ -90,7 +90,7 @@ Preferences are polymorphic and can reference either competitors or leagues. Any
 ```
 PUT /user/preferences
 ```
-Example Requests
+Example Request Bodies
 ```json
 {
   "user": {    
@@ -165,7 +165,7 @@ Expected Response: All user preferences
 ```
 POST /user/televisions
 ```
-Example Requests
+Example Request Body
 ```json
 {
   "television": {
@@ -173,7 +173,6 @@ Example Requests
     "cable_company": "Comcast"
   }
 }
-```
 ```
 Expected Response: All user televisions
 ``` json
