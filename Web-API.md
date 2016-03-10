@@ -161,7 +161,33 @@ Expected Response: All user preferences
   }
 ]
 ```
-
+### Televisions
+```
+POST /user/televisions
+```
+Example Requests
+```json
+{
+  "television": {
+    "brand": "Samsung",
+    "cable_company": "Comcast"
+  }
+}
+```
+```
+Expected Response: All user televisions
+``` json
+[
+  {
+    "brand": "Samsung",
+    "cable_company": "Comcast"
+  },
+  {
+    "brand": "Sony",
+    "cable_company": "Comcast"
+  }
+]
+```
 ### Authentication  
 Example Headers
 ```
