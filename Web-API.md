@@ -169,6 +169,7 @@ Example Request Body
 ```json
 {
   "television": {
+    "name": "Living Room",
     "brand": "Samsung",
     "cable_company": "Comcast"
   }
@@ -178,10 +179,12 @@ Expected Response Body: All user televisions
 ``` json
 [
   {
+    "name": "Living Room",
     "brand": "Samsung",
     "cable_company": "Comcast"
   },
   {
+    "name": "Bedroom",
     "brand": "Sony",
     "cable_company": "Comcast"
   }
