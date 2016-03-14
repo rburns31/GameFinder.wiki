@@ -190,6 +190,27 @@ Expected Response Body: All user televisions
   }
 ]
 ```
+### Channels
+```
+POST /user/channels
+```
+Example Request Body
+```json
+{
+  "channels": [
+    {
+      "channel_number": 46,
+      "channel_acronym": "ABC",
+    },
+    {
+      "channel_number": 12,
+      "channel_acronym": "TNT"
+    }
+  ]
+}
+```
+Expected Response Body: All user channels
+
 ### Authentication  
 Example Headers
 ```
