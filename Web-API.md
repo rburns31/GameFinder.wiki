@@ -215,6 +215,53 @@ Example Request Body
 ```
 Expected Response Body: All user channels
 
+### Games
+```
+GET /user/games
+```
+Example Response Body:
+``` json
+[
+  {
+    "score": 88,
+    "competitor_1": {
+      "id": 28923,
+      "league_id": 16,
+      "name": "Detroit Tigers"
+    },
+    "competitor_2": {
+      "id": 28915,
+      "league_id": 16,
+      "name": "Toronto Blue Jays"
+    },
+    "network": null,
+    "start_time": "2016-03-29T13:05:00.000-04:00",
+    "league": {
+      "id": 16,
+      "name": "MLB"
+    }
+  },
+  {
+    "score": 0,
+    "competitor_1": {
+      "id": 28933,
+      "league_id": 16,
+      "name": "St. Louis Cardinals"
+    },
+    "competitor_2": {
+      "id": 28944,
+      "league_id": 16,
+      "name": "Washington Nationals"
+    },
+    "network": "FS-M",
+    "start_time": "2016-03-29T13:05:00.000-04:00",
+    "league": {
+      "id": 16,
+      "name": "MLB"
+    }
+  }
+]
+```
 ### Authentication  
 Example Headers
 ```
