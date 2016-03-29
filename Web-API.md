@@ -179,11 +179,13 @@ Expected Response Body: All user televisions
 ``` json
 [
   {
+    "id": 1,
     "name": "Living Room",
     "brand": "Samsung",
     "cable_company": "Comcast"
   },
   {
+    "id": 2,
     "name": "Bedroom",
     "brand": "Sony",
     "cable_company": "Comcast"
