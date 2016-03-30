@@ -86,7 +86,7 @@ Error Response Body
 }
 ```
 ### Preferences
-Preferences are polymorphic and can reference either competitors or leagues. The optional "type" url parameter can be used to get a filter preferences (ex. /user/preferences/league).
+Preferences are polymorphic and can reference either competitors or leagues. The optional "type" url parameter can be used to filter preferences (ex. /user/preferences/league).
 ```
 GET /user/preferences/:type
 ```
