@@ -88,6 +88,38 @@ Error Response Body
 ### Preferences
 Preferences are polymorphic and can reference either competitors or leagues. Any preference with amount 0 will not be created, as 0 is the default preference.
 ```
+GET /user/preferences
+```
+Example Response Body
+```json
+[
+  {
+    "preference_type": "Competitor",
+    "preference_id": 22859,
+    "amount": 1,
+    "scale": 2
+  }, 
+  {
+    "preference_type": "Competitor",
+    "preference_id": 22860,
+    "amount": 1,
+    "scale": 2
+  },
+  {
+    "preference_type": "League",
+    "preference_id": 1,
+    "amount": 4,
+    "scale": 5
+  },
+  {
+    "preference_type": "League",
+    "preference_id": 2,
+    "amount": 2,
+    "scale": 5
+  }
+]
+```
+```
 PUT /user/preferences
 ```
 Example Request Bodies
@@ -133,49 +165,12 @@ or
 }
 ```
 Expected Response Body: All user preferences
-```json
-[
-  {
-    "preference_type": "Competitor",
-    "preference_id": 22859,
-    "amount": 1,
-    "scale": 2
-  }, 
-  {
-    "preference_type": "Competitor",
-    "preference_id": 22860,
-    "amount": 1,
-    "scale": 2
-  },
-  {
-    "preference_type": "League",
-    "preference_id": 1,
-    "amount": 4,
-    "scale": 5
-  },
-  {
-    "preference_type": "League",
-    "preference_id": 2,
-    "amount": 2,
-    "scale": 5
-  }
-]
-```
+
 ### Televisions
 ```
-POST /user/televisions
+GET /user/televisions
 ```
-Example Request Body
-```json
-{
-  "television": {
-    "name": "Living Room",
-    "brand": "Samsung",
-    "cable_company": "Comcast"
-  }
-}
-```
-Expected Response Body: All user televisions
+Example Response Body
 ``` json
 [
   {
@@ -192,7 +187,42 @@ Expected Response Body: All user televisions
   }
 ]
 ```
+```
+POST /user/televisions
+```
+Example Request Body
+```json
+{
+  "television": {
+    "name": "Living Room",
+    "brand": "Samsung",
+    "cable_company": "Comcast"
+  }
+}
+```
+Expected Response Body: All user televisions
+
 ### Channels
+```
+GET /user/channels
+```
+Example Response Body
+```json
+{
+  "channels": [
+    {
+      "channel_number": 46,
+      "channel_acronym": "ABC",
+      "television_id": 1
+    },
+    {
+      "channel_number": 12,
+      "channel_acronym": "TNT",
+      "television_id": 1
+    }
+  ]
+}
+```
 ```
 POST /user/channels
 ```
