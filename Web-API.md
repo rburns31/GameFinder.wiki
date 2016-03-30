@@ -86,9 +86,9 @@ Error Response Body
 }
 ```
 ### Preferences
-Preferences are polymorphic and can reference either competitors or leagues. Any preference with amount 0 will not be created, as 0 is the default preference.
+Preferences are polymorphic and can reference either competitors or leagues. The optional "type" url parameter can be used to get a filter preferences (ex. /user/preferences/league).
 ```
-GET /user/preferences
+GET /user/preferences/:type
 ```
 Example Response Body
 ```json
@@ -119,6 +119,7 @@ Example Response Body
   }
 ]
 ```
+Any preference with amount 0 will not be created, as 0 is the default preference.
 ```
 PUT /user/preferences
 ```
