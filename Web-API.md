@@ -210,7 +210,7 @@ GET /user/channels
 Example Response Body
 ```json
 {
-  "channels": [
+  [
     {
       "channel_number": 46,
       "channel_acronym": "ABC",
