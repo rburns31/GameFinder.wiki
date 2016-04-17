@@ -203,6 +203,17 @@ Example Request Body
 ```
 Expected Response Body: All user televisions
 
+```
+PUT /user/televisions/:id
+```
+Example Request Body
+```json
+{
+  "television": {
+    "selected": true
+  }
+}
+```
 ### Channels
 ```
 GET /user/channels
