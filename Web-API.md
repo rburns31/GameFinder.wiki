@@ -178,13 +178,15 @@ Example Response Body
     "id": 1,
     "name": "Living Room",
     "brand": "Samsung",
-    "cable_company": "Comcast"
+    "cable_company": "Comcast",
+    "selected": true
   },
   {
     "id": 2,
     "name": "Bedroom",
     "brand": "Sony",
-    "cable_company": "Comcast"
+    "cable_company": "Comcast",
+    "selected": false
   }
 ]
 ```
@@ -197,7 +199,8 @@ Example Request Body
   "television": {
     "name": "Living Room",
     "brand": "Samsung",
-    "cable_company": "Comcast"
+    "cable_company": "Comcast",
+    "selected": true
   }
 }
 ```
