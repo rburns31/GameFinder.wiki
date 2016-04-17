@@ -214,6 +214,8 @@ Example Request Body
   }
 }
 ```
+Expected Response Body: All user televisions
+
 ### Channels
 ```
 GET /user/channels
