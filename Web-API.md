@@ -225,20 +225,18 @@ GET /user/channels
 ```
 Example Response Body
 ```json
-{
-  [
-    {
-      "channel_number": 46,
-      "channel_acronym": "ABC",
-      "television_id": 1
-    },
-    {
-      "channel_number": 12,
-      "channel_acronym": "TNT",
-      "television_id": 1
-    }
-  ]
-}
+[
+  {
+    "channel_number": 46,
+    "channel_acronym": "ABC",
+    "television_id": 1
+  },
+  {
+    "channel_number": 12,
+    "channel_acronym": "TNT",
+    "television_id": 1
+  } 
+]
 ```
 ```
 POST /user/channels
